@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculator</title>
+        <style>
+            body{
+                background-color: black;
+            }
+            button{
+                border: none;
+                height: 100px;
+                width: 100px;
+                border-radius: 50px;
+                margin-left: 15px;
+                font-size: 50px;
+                cursor: pointer;
+            }
+            .mthd{
+                background-color:darkorange;
+                color: white;
+            }
+            .numbers,.last{
+                color: white;
+                background-color: rgb(56, 53, 53);
+            }
+
+            .st_line{
+                background-color: gray;
+            }
+            .results{
+                padding-top: 20px;
+                
+                color: white;
+            }
+            h1{
+                width: 420px;
+                text-align: right;
+                margin: 0;
+                font-size: 80px;
+                display: block;
+                min-height: 1em;
+            }
+        </style>
+        <script src="scripts/calculator.js"></script>
+    </head>
+
+    <body>
+        <p>
+            <h1 class="results"></h1>
+        </p>
+        <p>
+            <button id="del" class="st_line del">C</button>
+            <button id="ac" class=" all_clear st_line ">AC</button>
+            <button id="percentage " class="st_line display" data-value="%">%</button>
+            <button id="divide " class="mthd display" data-value="÷">÷</button>
+        </p>
+        <p>
+            <button class="numbers display" data-value="7">7</button>
+            <button class="numbers display" data-value="8">8</button>
+            <button class="numbers display" data-value="9">9</button>
+            <button id="multiply" class="mthd display" data-value="×">×</button>
+        </p>
+        <p>
+            <button class="numbers display" data-value="4">4</button>
+            <button class="numbers display" data-value="5">5</button>
+            <button class="numbers display" data-value="6">6</button>
+            <button id="minus" class="mthd display" data-value="-">-</button>
+        </p>
+        <p>
+            <button class="numbers display" data-value="1">1</button>
+            <button class="numbers display" data-value="2">2</button>
+            <button class="numbers display" data-value="3">3</button>
+            <button id="plus" class="mthd display" data-value="+">+</button>
+        </p>
+        <p>
+            <button id="plus_minus" class="last display plus_minus " data-value="y">(-)</button>
+            <button class="numbers display" data-value="0">0</button>
+            <button id="dot" class="last display dot" data-value=".">.</button>
+            <button id="equal" class="equal">=</button>
+        </p>
+    </body>
+</html>
